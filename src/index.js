@@ -25,6 +25,6 @@ function verificaPalavrasDuplicadas(texto) {
              resultado[palavraLimpa] = (resultado[palavraLimpa] || 0) + 1
         }
 }) ;
-    console.log(resultado);
+    return resultado;
 
 }
